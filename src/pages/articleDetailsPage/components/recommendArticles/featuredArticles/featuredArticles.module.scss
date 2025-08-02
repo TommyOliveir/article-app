@@ -1,0 +1,11 @@
+@use 'styles/mixin.scss' as mixin;
+
+.featured {
+    @include mixin.desktop {
+        width: fit-content;
+        margin-top: 1em;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1em;
+      }
+}

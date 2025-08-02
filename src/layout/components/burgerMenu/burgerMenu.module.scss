@@ -1,0 +1,14 @@
+@use 'styles/mixin.scss' as mixin;
+
+.container {
+  margin: 0 1.4em;
+  padding: .5em .8em;
+  @include mixin.light-to-dark-gradient;
+  border-radius: 10px;
+  align-self: flex-start;
+  display: flex;
+  gap: 20px;
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+}

@@ -1,0 +1,14 @@
+.filterNavigation {
+  display: flex;
+  flex-direction: column;
+  padding: 2em 0 0;
+  gap: 1em;
+  a {
+    &:hover {
+      color: #fff;
+    }
+  }
+}
+
+
+

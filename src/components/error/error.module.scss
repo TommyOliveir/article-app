@@ -1,0 +1,21 @@
+@use 'styles/mixin.scss' as mixin;
+
+.error {
+  color: mixin.$grey;
+  display: grid;
+  place-items: center;
+  height: 400px;
+  text-align: center;
+  font-size: 30px;
+  img {
+    width: 20px;
+    margin-right: 0.5em;
+  }
+  button {
+    width: 140px;
+    display: flex;
+    justify-content: center;
+    text-transform: uppercase;
+    margin: 1em auto;
+  }
+}

@@ -1,0 +1,49 @@
+@use 'styles/mixin.scss' as mixin;
+
+.sidebar {
+  align-self: flex-start;
+  width: 100%;
+  padding: 1em;
+  display: flex;
+  flex-direction: column;
+  gap: 2em;
+  @include mixin.desktop {
+    flex-direction: column;
+    padding: 0 4em;
+    margin: 0;
+    width: fit-content;
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+  }
+}
+
+.container {
+  @include mixin.light-to-dark-gradient;
+  border-radius: 10px;
+  padding: 1em 1em 2em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8em;
+  width: 100%;
+  @include mixin.desktop {
+    width: 240px;
+    padding: 0 0.8em;
+  }
+}
+
+.profileContainer {
+  @include mixin.light-to-dark-gradient;
+  border-radius: 10px;
+  padding: 0 1em ;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  @include mixin.desktop {
+    width: 240px;
+  }
+}
+
+.search {
+  width: 100%;
+}

@@ -1,0 +1,294 @@
+{
+  "users": [
+    {
+      "email": "sample@gmail.com",
+      "password": "$2a$10$MQxzD614U8ADTaPqjBLcrOX5i/5CPxxryUtG7vNdq/hNEHa./2//W",
+      "username": "Tommy Oliveir",
+      "dob": "1991-01-06",
+      "gender": "male",
+      "id": 1
+    },
+    {
+      "email": "test@gmail.com",
+      "password": "$2a$10$JY3VZQFC9aZaoTtct3IJxe54NEYcA4MF7wjXAWDYmzG4zQ0/V99hK",
+      "username": "Keanu Reeves",
+      "dob": "1991-01-12",
+      "gender": "male",
+      "id": 2
+    },
+    {
+      "email": "teeeest@gmail.com",
+      "password": "$2a$10$/YSVvFny2DKk2Cekrohsk.SScLZHX98zH3xAruGzqwUI2ovEEswrG",
+      "username": "lalalalalla",
+      "dob": "1222-04-04",
+      "gender": "female",
+      "id": 3
+    },
+    {
+      "email": "laridatommy@gmail.com",
+      "password": "$2a$10$NQig8ezfOcWNI6N4l3dE0u0X0Nyo5ffo/x/e6DLBn8sAIspqeDt0q",
+      "username": "tommyoliveir",
+      "dob": "1991-07-02",
+      "gender": "male",
+      "id": 4
+    }
+  ],
+  "articles": [
+    {
+      "title": "Rock collection",
+      "tags": "nature, rock,  calm",
+      "imageURL": "https://cdn.pixabay.com/photo/2024/01/05/16/04/rocks-8489732_640.jpg",
+      "description": "Look for at least 10 rocks in different places, like a playground, park, beach, or along a lake or river. Avoid collecting from places like gravel pits or ...",
+      "userId": 1,
+      "dateCreated": "2024-02-21T11:52:40.150Z",
+      "views": 1239,
+      "id": 1
+    },
+    {
+      "title": "Reindeer",
+      "tags": "animal, snow, nature",
+      "imageURL": "https://cdn.pixabay.com/photo/2024/01/19/11/19/animal-8518802_640.png",
+      "description": "The reindeer or caribou (Rangifer tarandus) is a species of deer with circumpolar distribution, native to Arctic, subarctic, tundra, boreal, and mountainous ...",
+      "userId": 1,
+      "dateCreated": "2024-02-21T12:00:02.754Z",
+      "views": 142,
+      "id": 2
+    },
+    {
+      "title": "Lone Wolf",
+      "tags": "animal, snow, wolf",
+      "imageURL": "https://cdn.pixabay.com/photo/2019/09/17/14/24/wolf-4483675_640.jpg",
+      "description": "The wolf also known as the gray wolf or grey wolf, is a large canine native to Eurasia and North America. More than thirty subspecies of Canis lupus have ...",
+      "userId": 1,
+      "dateCreated": "2024-02-21T13:07:53.441Z",
+      "views": 46,
+      "id": 3
+    },
+    {
+      "title": "Eagle Look",
+      "tags": "animal, eagle, bird",
+      "imageURL": "https://cdn.pixabay.com/photo/2014/05/11/13/39/bird-341898_640.jpg",
+      "description": "Eagles are large, powerfully-built birds of prey, with heavy heads and beaks. Even the smallest eagles, such as the booted eagle (Hieraaetus pennatus), which is ...",
+      "userId": 1,
+      "dateCreated": "2024-02-21T13:16:16.382Z",
+      "views": 27,
+      "id": 4
+    },
+    {
+      "title": "Palawan",
+      "tags": "nature, beach, sea",
+      "imageURL": "https://cdn.pixabay.com/photo/2020/01/11/09/28/island-hopping-4756966_640.jpg",
+      "description": "Palawan, officially the Province of Palawan, is an archipelagic province of the Philippines that is located in the region of Mimaropa. It is the largest province in the country in terms of total area of 14,649.73 km².",
+      "userId": 1,
+      "dateCreated": "2024-02-21T13:18:20.980Z",
+      "views": 66,
+      "id": 5
+    },
+    {
+      "title": "Grand Canyon",
+      "tags": "nature, rock, solid",
+      "imageURL": "https://cdn.pixabay.com/photo/2015/07/14/03/39/grand-canyon-844137_640.jpg",
+      "description": "A canyon gorge or chasm, is a deep cleft between escarpments or cliffs resulting from weathering and the erosive activity of a river over geologic time ...",
+      "userId": 1,
+      "dateCreated": "2024-02-21T13:20:40.185Z",
+      "views": 89,
+      "id": 6
+    },
+    {
+      "title": "Ratings",
+      "tags": "unknown, black, dull",
+      "imageURL": "https://cdn.pixabay.com/photo/2016/11/27/21/42/stock-1863880_640.jpg",
+      "description": "Continuous, Perceptual Testing. We keep the products that we review until they are discontinued, so we can go back and compare them to ensure our reviews are .",
+      "userId": 1,
+      "dateCreated": "2024-02-21T13:22:27.814Z",
+      "views": 75,
+      "id": 7
+    },
+    {
+      "title": "Cat cute",
+      "tags": "nature, yellow,  calm",
+      "imageURL": "https://cdn.pixabay.com/photo/2021/08/27/10/16/cat-6578336_1280.jpg",
+      "description": "this is a cat this is a catthis is a catthis is a catthis is a catthis is a catthis is a catthis is a catthis is a catthis is a catthis is a cat",
+      "userId": 2,
+      "dateCreated": "2024-04-16T13:40:16.733Z",
+      "views": 4,
+      "id": 10
+    },
+    {
+      "title": "Diamond",
+      "tags": "Gem, luxury, purple",
+      "imageURL": "https://cdn.pixabay.com/photo/2022/09/02/19/55/crystal-7428278_640.jpg",
+      "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
+      "userId": 2,
+      "dateCreated": "2024-04-17T09:30:15.363Z",
+      "views": 7,
+      "id": 11
+    },
+    {
+      "title": "Flower ",
+      "tags": "nature, Purple,  calm",
+      "imageURL": "https://cdn.pixabay.com/photo/2015/05/12/20/53/flowers-764711_640.jpg",
+      "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
+      "userId": 2,
+      "dateCreated": "2024-04-17T09:31:12.894Z",
+      "views": 0,
+      "id": 12
+    },
+    {
+      "title": "Pirate ship",
+      "tags": "nature, yellow,  calm",
+      "imageURL": "https://cdn.pixabay.com/photo/2024/02/13/17/30/sailing-ship-8571483_640.jpg",
+      "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
+      "userId": 2,
+      "dateCreated": "2024-04-17T09:32:37.715Z",
+      "views": 1,
+      "id": 13
+    },
+    {
+      "title": "Mountain view",
+      "tags": "nature, yellow,  calm",
+      "imageURL": "https://cdn.pixabay.com/photo/2023/04/29/09/51/polana-kalatowki-7958161_640.jpg",
+      "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
+      "userId": 2,
+      "dateCreated": "2024-04-17T09:34:03.690Z",
+      "views": 1,
+      "id": 14
+    },
+    {
+      "title": "Tokyo Japan",
+      "tags": "mountain, nature, japan",
+      "imageURL": "https://cdn.pixabay.com/photo/2018/08/26/11/09/fuji-3632006_640.jpg",
+      "description": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. ",
+      "userId": 2,
+      "dateCreated": "2024-04-19T12:14:53.646Z",
+      "views": 4,
+      "id": 15
+    },
+    {
+      "title": "Mayon volcano",
+      "tags": "Volcano, mountain, nature",
+      "imageURL": "https://media.istockphoto.com/id/176892793/photo/a-scenic-view-of-mayon-volcano.jpg?s=612x612&w=0&k=20&c=gjbf6kerjz_rPVgphAFKXQi8HgPKa8PJxpImrG7-uz4=",
+      "description": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. ",
+      "userId": 2,
+      "dateCreated": "2024-04-19T12:16:32.998Z",
+      "views": 1,
+      "id": 16
+    },
+    {
+      "title": "Pompeii",
+      "tags": "ancient, city, ruins",
+      "imageURL": "https://cdn.pixabay.com/photo/2019/03/13/21/52/pompeii-4053847_640.jpg",
+      "description": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. ",
+      "userId": 2,
+      "dateCreated": "2024-04-19T12:18:17.773Z",
+      "views": 1,
+      "id": 17
+    },
+    {
+      "title": "Switzerland",
+      "tags": "mountain, green,  nature",
+      "imageURL": "https://cdn.pixabay.com/photo/2019/08/23/12/02/lake-4425606_640.jpg",
+      "description": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. ",
+      "userId": 2,
+      "dateCreated": "2024-04-19T12:21:47.724Z",
+      "views": 0,
+      "id": 18
+    },
+    {
+      "title": "Napoli Pizza",
+      "tags": "food, pizza, napoli",
+      "imageURL": "https://media.istockphoto.com/id/1155724039/photo/italian-traditional-pizza-margherita-baked-in-the-wood-fired-oven.jpg?s=612x612&w=0&k=20&c=3vCKJBBJuOHbGmkR4wG50b0uWpW7H9v3hm8clvRbvUU=",
+      "description": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. ",
+      "userId": 2,
+      "dateCreated": "2024-04-19T12:23:11.108Z",
+      "views": 13,
+      "id": 19
+    },
+    {
+      "title": "Taal volcano",
+      "tags": "nature, lake, volcano",
+      "imageURL": "https://media.istockphoto.com/id/533910373/photo/philippines-lake-taal-volcano-tagaytay.jpg?s=612x612&w=0&k=20&c=J3haSEn1j0VSfwXm85DkKKbvO-U2Vf0608DduyRKW6M=",
+      "description": "t is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. T",
+      "userId": 2,
+      "dateCreated": "2024-04-19T12:25:14.449Z",
+      "views": 0,
+      "id": 20
+    },
+    {
+      "title": "Aurora Borelis",
+      "tags": "lights, wanders, cold",
+      "imageURL": "https://cdn.pixabay.com/photo/2016/02/07/19/48/aurora-1185464_640.jpg",
+      "description": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. T",
+      "userId": 2,
+      "dateCreated": "2024-04-19T12:27:17.404Z",
+      "views": 1,
+      "id": 21
+    },
+    {
+      "title": "Mangoes",
+      "tags": "fruit, yellow,  mango",
+      "imageURL": "https://cdn.pixabay.com/photo/2023/09/29/07/58/mango-8283268_1280.jpg",
+      "description": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. ",
+      "userId": 2,
+      "dateCreated": "2024-04-19T12:28:46.895Z",
+      "views": 1,
+      "id": 22
+    },
+    {
+      "title": "Gundam",
+      "tags": "robot, japan, technology",
+      "imageURL": "https://cdn.pixabay.com/photo/2023/08/15/02/45/gundam-8191138_640.jpg",
+      "description": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. ",
+      "userId": 2,
+      "dateCreated": "2024-04-19T12:30:06.138Z",
+      "views": 2,
+      "id": 23
+    }
+  ],
+  "ratings": [
+    {
+      "rating": 4,
+      "articleId": 1,
+      "userId": 2,
+      "id": 1
+    },
+    {
+      "rating": 5,
+      "articleId": 2,
+      "userId": 2,
+      "id": 2
+    },
+    {
+      "rating": 2,
+      "articleId": 3,
+      "userId": 2,
+      "id": 3
+    },
+    {
+      "rating": 2,
+      "articleId": 3,
+      "userId": 2,
+      "id": 4
+    }
+  ],
+  "comments": [
+    {
+      "comment": "fresh",
+      "articleId": 2,
+      "userId": 2,
+      "id": 1
+    },
+    {
+      "comment": "fresh 1",
+      "articleId": 1,
+      "userId": 2,
+      "id": 2
+    },
+    {
+      "comment": "another comment rock",
+      "articleId": 1,
+      "userId": 2,
+      "id": 3
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  backdrop-filter: blur(2px);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modalContainer {
+  min-width: 400px;
+  border-radius: 10px;
+  background: linear-gradient(108deg, #31363b 0%, #181a1c 100%);
+  padding: 2em;
+
+  button {
+    width: 200px;
+    margin-top: 1em;
+  }
+}

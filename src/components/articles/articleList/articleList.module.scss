@@ -1,0 +1,20 @@
+@use '../../../styles/mixin.scss' as mixin;
+
+.articleList {
+  grid-gap: 1.5em 3em;
+  @include mixin.desktop {
+    display: grid;
+    grid-template-columns: auto auto auto;
+  }
+}
+
+.invisibleDiv {
+  padding-top: 5px;
+  height: 100vh;
+  grid-column: 1/4;
+  display: flex;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  grid-gap: 1.5em 3em;
+}
+

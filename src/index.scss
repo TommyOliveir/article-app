@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&display=swap');
+
+:root {
+  line-height: 1.5;
+  font-weight: 400;
+  background-color: #161616;
+  color: #ffffff;
+  font-family: Montserrat;
+}
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+body {
+  display: grid;
+  place-content: center;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+

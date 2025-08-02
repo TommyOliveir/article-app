@@ -1,0 +1,35 @@
+.profileIcons {
+  padding: 1.5em 0;
+  display: flex;
+  gap: 1em;
+  justify-content: space-between;
+  a,
+  button {
+    transition: all 0.2s ease-in-out;
+    &:hover {
+      transform: scale(0.9);
+    }
+  }
+  button {
+    border: none;
+    cursor: pointer;
+  }
+}
+
+.icon {
+  font-size: 12px;
+  border-radius: 10px;
+  background: linear-gradient(225deg, #a654ff 0%, #bf8efd 100%);
+  display: grid;
+  place-content: center;
+  padding: 0.5em 0.5em;
+  img {
+    width: 16px;
+    height: 15px;
+  }
+}
+
+.login {
+  width: 130px;
+  color: #1b1e20;
+}

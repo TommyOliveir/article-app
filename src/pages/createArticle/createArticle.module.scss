@@ -1,0 +1,8 @@
+@use 'styles/mixin.scss' as mixin;
+
+.header {
+  @include mixin.light-to-dark-gradient;
+  padding: 1em;
+  border-radius: 10px;
+}
+

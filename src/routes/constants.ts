@@ -1,0 +1,16 @@
+export const APPLICATION_ROUTES = {
+  home: '/',
+  about: '/about',
+  profile: '/profile',
+  createArticle: '/articles/create',
+  login: '/login',
+  logout: '/logout',
+  allPosts: '/allPosts',
+  ITPost: '/itposts',
+  cars: '/cars',
+  economy: '/economy',
+  science: '/science',
+  registration: '/registration',
+  articleList: '/articleList',
+  articles: '/articles',
+};

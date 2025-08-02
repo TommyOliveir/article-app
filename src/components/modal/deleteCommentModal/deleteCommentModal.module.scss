@@ -1,0 +1,20 @@
+.deleteComment {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.text {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.buttons {
+  width: 60%;
+  display: flex;
+  gap: 1em;
+  margin-left: auto;
+
+  button {
+    padding: 10px;
+  }
+}

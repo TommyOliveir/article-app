@@ -1,0 +1,30 @@
+@use 'styles/mixin.scss' as mixin;
+
+.sortSelect {
+  color: #aeafb0;
+  width: 70px;
+  padding: 0;
+  background: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.sort {
+  margin: 3em 0 1em;
+  ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 5px;
+  }
+
+  a {
+    display: flex;
+    width: 70px;
+    justify-content: space-between;
+    color: mixin.$text-color;
+    align-items: center;
+  }
+  .icon {
+    width: 12px;
+  }
+}

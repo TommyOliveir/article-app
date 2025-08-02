@@ -1,0 +1,9 @@
+@use 'styles/mixin.scss' as mixin;
+
+.container {
+  @include mixin.desktop {
+    position: relative;
+    display: flex;
+    padding: 2em 0;
+  }
+}

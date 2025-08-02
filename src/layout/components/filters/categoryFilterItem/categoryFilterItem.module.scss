@@ -1,0 +1,19 @@
+.active {
+    border-radius: 10px;
+    background: linear-gradient(225deg, #a654ff 0%, #bf8efd 100%);
+    color: #fff;
+    width: 100%;
+    padding: 0.4em 0.8em;
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    &:after {
+      content: url('src/assets/images/filterIcon.svg');
+    }
+  }
+
+  .navLink {
+    color: rgba(255, 255, 255, 0.62);
+    padding: 0.4em 0.8em;
+  }
+  

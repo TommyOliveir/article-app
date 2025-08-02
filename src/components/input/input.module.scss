@@ -1,0 +1,22 @@
+@use '../../styles/mixin.scss' as mixin;
+
+.input {
+  color: rgba(255, 255, 255, 0.5);
+  padding: 1em ;
+  @include mixin.dark-gradient;
+  border-radius: 10px;
+  border: none;
+  margin: .7em auto;
+  width: 100%;
+  resize: none;
+  scrollbar-width: none;  
+  -ms-overflow-style: none;  
+}
+
+
+input[type='date']::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  border-radius: 4px;
+  margin-right: 2px;
+  filter: invert(1);
+}

@@ -1,0 +1,55 @@
+@use 'styles/mixin.scss' as mixin;
+
+.container {
+  display: flex;
+  @include mixin.dark-gradient;
+  gap: 1em;
+  padding: 1em;
+  margin: 1em 0;
+  border-radius: 10px;
+  width: 100%;
+  img {
+    width: 80px;
+  }
+
+  &:hover {
+    .icons {
+      display: flex;
+    }
+  }
+}
+
+.flex {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5em;
+  a {
+    color: #fff;
+  }
+}
+
+.flexGrow {
+  flex-grow: 1;
+}
+
+.icons {
+  display: none;
+  gap: 0.5em;
+  img {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    &:hover {
+      transform: scale(0.8);
+      transition: transform 0.3s ease;
+    }
+    &:active {
+      transform: scale(1.3);
+      transition: transform 0.3s ease;
+    }
+  }
+  button {
+    background: none;
+    border: none;
+  }
+}

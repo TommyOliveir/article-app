@@ -1,0 +1,21 @@
+@use '../../styles/mixin.scss' as mixin;
+
+.select {
+  color: rgba(255, 255, 255, 0.5);
+  padding: 1em;
+  @include mixin.dark-gradient;
+  border-radius: 10px;
+  border: none;
+  margin: 1em auto;
+  width: 100%;
+}
+
+.options {
+  color: rgb(255, 255, 255);
+  background-color: #886767;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+}

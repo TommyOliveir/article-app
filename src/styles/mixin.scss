@@ -1,0 +1,20 @@
+$text-color:#AEAFB0;
+$dark-gradient: linear-gradient(120deg, #33383d 0%, #181a1c 100%);
+$desktop-width: 1024px;
+$grey:#ffffff80;
+
+
+@mixin desktop {
+  @media (min-width: #{$desktop-width}) {
+    @content;
+  }
+}
+
+@mixin dark-gradient {
+  background: linear-gradient(120deg, #1C1E22 8.77%, #25292D 103.11%);
+}
+ 
+@mixin light-to-dark-gradient {
+    background-color: #33383d;
+    background-image: linear-gradient(92deg, #33383d 0%, #181a1c 100%);
+}
